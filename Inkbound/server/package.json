@@ -1,0 +1,10 @@
+{
+  "name": "inkbound-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node local-dev.mjs"
+  }
+}
