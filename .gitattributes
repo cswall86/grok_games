@@ -1,0 +1,86 @@
+# Text and line endings for Unity YAML. Binary art, audio, models, and
+# native plugins go through Git LFS. ScriptableObjects, scenes, prefabs,
+# and materials stay as text so they can be diffed.
+#
+# Install Git LFS once per machine before adding those binaries:
+#   git lfs install
+
+* text=auto eol=lf
+
+*.cs                text eol=lf diff=csharp
+*.shader            text eol=lf linguist-language=hlsl
+*.hlsl              text eol=lf linguist-language=hlsl
+*.cginc             text eol=lf
+*.compute           text eol=lf linguist-language=hlsl
+
+*.asmdef            text eol=lf linguist-language=json
+*.asmref            text eol=lf linguist-language=json
+*.inputactions      text eol=lf linguist-language=json
+*.shadergraph       text eol=lf linguist-language=json
+*.shadersubgraph    text eol=lf linguist-language=json
+
+*.anim              text eol=lf linguist-language=yaml
+*.asset             text eol=lf linguist-language=yaml
+*.controller        text eol=lf linguist-language=yaml
+*.mask              text eol=lf linguist-language=yaml
+*.mat               text eol=lf linguist-language=yaml
+*.meta              text eol=lf linguist-language=yaml
+*.overrideController text eol=lf linguist-language=yaml
+*.playable          text eol=lf linguist-language=yaml
+*.prefab            text eol=lf linguist-language=yaml
+*.preset            text eol=lf linguist-language=yaml
+*.renderTexture     text eol=lf linguist-language=yaml
+*.shadervariants    text eol=lf linguist-language=yaml
+*.spriteatlas       text eol=lf linguist-language=yaml
+*.terrainlayer      text eol=lf linguist-language=yaml
+*.unity             text eol=lf linguist-language=yaml
+*.physicMaterial    text eol=lf linguist-language=yaml
+*.physicsMaterial2D text eol=lf linguist-language=yaml
+
+# Baked lighting data is binary even though the extension is .asset.
+LightingData.asset  binary
+
+# Git LFS — images
+*.bmp               filter=lfs diff=lfs merge=lfs -text
+*.exr               filter=lfs diff=lfs merge=lfs -text
+*.gif               filter=lfs diff=lfs merge=lfs -text
+*.hdr               filter=lfs diff=lfs merge=lfs -text
+*.jpeg              filter=lfs diff=lfs merge=lfs -text
+*.jpg               filter=lfs diff=lfs merge=lfs -text
+*.png               filter=lfs diff=lfs merge=lfs -text
+*.psd               filter=lfs diff=lfs merge=lfs -text
+*.tga               filter=lfs diff=lfs merge=lfs -text
+*.tif               filter=lfs diff=lfs merge=lfs -text
+*.tiff              filter=lfs diff=lfs merge=lfs -text
+*.webp              filter=lfs diff=lfs merge=lfs -text
+*.cubemap           filter=lfs diff=lfs merge=lfs -text
+
+# Git LFS — audio
+*.aif               filter=lfs diff=lfs merge=lfs -text
+*.aiff              filter=lfs diff=lfs merge=lfs -text
+*.mp3               filter=lfs diff=lfs merge=lfs -text
+*.ogg               filter=lfs diff=lfs merge=lfs -text
+*.wav               filter=lfs diff=lfs merge=lfs -text
+
+# Git LFS — video
+*.avi               filter=lfs diff=lfs merge=lfs -text
+*.mov               filter=lfs diff=lfs merge=lfs -text
+*.mp4               filter=lfs diff=lfs merge=lfs -text
+
+# Git LFS — 3D models
+*.blend             filter=lfs diff=lfs merge=lfs -text
+*.fbx               filter=lfs diff=lfs merge=lfs -text
+*.FBX               filter=lfs diff=lfs merge=lfs -text
+*.obj               filter=lfs diff=lfs merge=lfs -text
+*.dae               filter=lfs diff=lfs merge=lfs -text
+*.3ds               filter=lfs diff=lfs merge=lfs -text
+*.dxf               filter=lfs diff=lfs merge=lfs -text
+*.stl               filter=lfs diff=lfs merge=lfs -text
+
+# Git LFS — fonts, native plugins, packages
+*.otf               filter=lfs diff=lfs merge=lfs -text
+*.ttf               filter=lfs diff=lfs merge=lfs -text
+*.dll               filter=lfs diff=lfs merge=lfs -text
+*.so                filter=lfs diff=lfs merge=lfs -text
+*.bundle            filter=lfs diff=lfs merge=lfs -text
+*.unitypackage      filter=lfs diff=lfs merge=lfs -text
