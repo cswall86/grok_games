@@ -1,0 +1,11 @@
+STORY SO FAR:
+[Beat 2] Prose 2.… → "Choice 2"
+[Beat 3] Prose 3.… → "Choice 3"
+[Beat 4] Prose 4.… → "Choice 4"
+[Beat 5] Prose 5.… → "Choice 5"
+[Beat 6] Prose 6.… → "Choice 6"
+
+BEAT 10/10 | Duality: -12 (positive=light, negative=corrupt) | Health: 40/100 | Items: [lantern, key]
+PLAYER CHOICE: "Open the cellar"
+[FINAL BEAT — write a conclusive ending, set isEnding=true, assign reputation]
+Continue the story.
