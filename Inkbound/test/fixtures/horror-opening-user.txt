@@ -1,0 +1,4 @@
+BEAT 1/10 | Sanity: 100/100
+PLAYER CHOICE: "Open the story. Begin immediately with a vivid, immersive scene that plunges the player in."
+
+Continue the story.

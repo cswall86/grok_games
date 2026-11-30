@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inkbound</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-genre="none" data-stage="0" data-mood="neutral">
+  <p class="mock" data-mock hidden>Mock story. No model is being called. This is one fixed chapter so you can play without an API key. Meters, the codex, and rewind are real. Your choices are sent, and the fixed chapter does not branch on them.</p>
+  <p class="offline" data-offline hidden>The story server is not running. In the Inkbound folder, run <code>npx netlify dev</code> and open the URL it prints.</p>
+
+  <header class="top" data-top hidden>
+    <p class="brand">INKBOUND</p>
+    <p class="beat" data-beat></p>
+    <div class="meters">
+      <div class="meter" data-meter="sanity">
+        <span data-sanity-label>SANITY</span>
+        <span class="track"><span class="fill" data-sanity-fill></span></span>
+      </div>
+      <div class="meter" data-meter="health" hidden>
+        <span data-health-label>HP</span>
+        <span class="track"><span class="fill hp" data-health-fill></span></span>
+      </div>
+      <div class="meter" data-meter="soul" hidden>
+        <span data-soul-label>SOUL</span>
+        <span class="track soul-track"><span class="fill soul" data-soul-fill></span></span>
+      </div>
+      <button type="button" class="codex-mark" data-codex-open title="Codex">◆</button>
+    </div>
+  </header>
+  <div class="progress" data-progress-wrap hidden><span data-progress></span></div>
+
+  <main>
+    <section class="landing" data-panel="landing">
+      <h1>I N K B O U N D</h1>
+      <div class="genre-row">
+        <button type="button" class="card horror" data-genre-pick="horror">
+          <strong>HORROR</strong>
+          <span>Something waits in the dark.</span>
+        </button>
+        <button type="button" class="card fantasy" data-genre-pick="fantasy">
+          <strong>FANTASY</strong>
+          <span>The realm bends to your choices.</span>
+        </button>
+      </div>
+      <button type="button" class="codex-link" data-codex-open data-landing-codex hidden>◆  CODEX</button>
+    </section>
+
+    <section class="session" data-panel="session" hidden>
+      <button type="button" class="back" data-back>←  BACK</button>
+      <p class="session-genre" data-session-genre></p>
+      <p class="session-ask">How long do you have?</p>
+      <button type="button" class="length" data-session="quick"><strong>Quick Tale</strong><span>~10 min · One tight chapter</span></button>
+      <button type="button" class="length" data-session="full"><strong>Full Story</strong><span>~25 min · A complete arc</span></button>
+      <button type="button" class="length" data-session="deep"><strong>Deep Dive</strong><span>~45 min · Epic journey</span></button>
+      <p class="loading" data-session-loading hidden>THE INK FLOWS…</p>
+      <p class="error" data-session-error hidden></p>
+    </section>
+
+    <section class="playing" data-panel="playing" hidden>
+      <article class="prose" data-prose aria-live="polite"></article>
+      <div class="inventory" data-inventory hidden></div>
+      <p class="loading" data-play-loading hidden>THE INK FLOWS…</p>
+      <label class="wildcard" data-wildcard-label hidden></label>
+      <input class="wildcard-input" data-wildcard type="text" hidden autocomplete="off">
+      <div class="choices" data-choices></div>
+      <p class="error" data-play-error hidden></p>
+      <section class="ending" data-ending hidden>
+        <p class="ending-kicker">YOUR STORY ENDS HERE</p>
+        <h2 data-ending-title></h2>
+        <p data-ending-stats></p>
+        <button type="button" data-play-again>Play Again</button>
+        <button type="button" class="quiet" data-ending-rewind>↩  Last crossroads</button>
+        <button type="button" class="quiet" data-menu>Main Menu</button>
+      </section>
+    </section>
+  </main>
+
+  <div class="codex" data-codex hidden>
+    <button type="button" class="codex-shade" data-codex-close aria-label="Close codex"></button>
+    <div class="codex-card" role="dialog" aria-labelledby="codex-title">
+      <h2 id="codex-title">◆  CODEX</h2>
+      <button type="button" class="codex-x" data-codex-close aria-label="Close">×</button>
+      <div data-codex-list></div>
+    </div>
+  </div>
+
+  <script type="module" src="/game.js"></script>
+</body>
+</html>
