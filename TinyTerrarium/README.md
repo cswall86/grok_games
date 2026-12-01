@@ -4,14 +4,14 @@ A starting Unity project for a small cozy game: one glass jar on a desk. This fo
 
 The editor version is pinned in `ProjectSettings/ProjectVersion.txt`:
 
-**Unity 6000.0.86f1** (Unity 6.0 LTS, changeset `08914fffc5c2`)
+**Unity 6000.6.11f1** (changeset `34837772f4f8`)
 
 ## Open it in Unity Hub
 
-You need [Unity Hub](https://unity.com/download) and that exact editor. A newer Unity will offer to upgrade the project. Stay on 6000.0.86f1 so the project matches this folder.
+You need [Unity Hub](https://unity.com/download) and that exact editor. A newer Unity will offer to upgrade the project. Stay on 6000.6.11f1 so the project matches this folder.
 
 1. Install Unity Hub.
-2. In Hub, open **Installs**, choose **Install Editor**, then **Archive** (or go to the [6000.0.86f1 release page](https://unity.com/releases/editor/whats-new/6000.0.86f1)) and install **6000.0.86f1**. The modules Hub offers for Windows, Mac, and Linux players are enough. You do not need Android or iOS for this game.
+2. In Hub, open **Installs**, choose **Install Editor**, then **Archive** (or go to the [6000.6.11f1 release page](https://unity.com/releases/editor/whats-new/6000.6.11f1)) and install **6000.6.11f1**. The modules Hub offers for Windows, Mac, and Linux players are enough. You do not need Android or iOS for this game.
 3. In Hub, click **Add** → **Add project from disk**.
 4. Select this `TinyTerrarium` folder (the one that contains `Assets` and `ProjectSettings`), not the folder above it.
 5. Open the project. The first open imports packages that ship with that editor. Give it a few minutes. Unity may create `Packages/packages-lock.json`; that file records the exact package versions and is safe to commit. If Unity says it needs to restart to enable the Input System, click **Yes**.
